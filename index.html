@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#efede7" />
+    <meta name="description" content="Ungewohnte Perspektiven, klare Ideen und Projekte mit Anspruch." />
+    <title>Mit Anspruch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav shell">
+      <a class="brand" href="#top" aria-label="Zur Startseite">
+        <span class="brand-mark">M/A</span>
+        <span>Mit Anspruch</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#about">Über mich</a>
+        <a href="#work">Arbeiten</a>
+        <a class="nav-contact" href="#contact">Kontakt <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero shell">
+        <p class="eyebrow"><span></span> Unabhängig &amp; neugierig</p>
+        <h1>Ideen brauchen<br /><em>Widerstand.</em></h1>
+        <div class="hero-bottom">
+          <p class="intro">Ich gestalte Projekte, die Haltung zeigen, Fragen stellen und Menschen verbinden.</p>
+          <a class="circle-link" href="#work" aria-label="Zu ausgewählten Arbeiten">
+            <span>Entdecken</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="manifesto shell" id="about">
+        <p class="section-label">01 / Haltung</p>
+        <blockquote>
+          Nicht perfekt sein.<br />
+          <span>Besser werden.</span>
+        </blockquote>
+        <p class="manifesto-copy">Neugier schlägt Gewissheit. Zusammenarbeit schlägt Ego. Gute Arbeit entsteht dort, wo Perspektiven aufeinander treffen und Erwartungen nicht das Ende, sondern den Anfang bilden.</p>
+      </section>
+
+      <section class="work shell" id="work">
+        <div class="section-heading">
+          <p class="section-label">02 / Ausgewählte Arbeiten</p>
+          <p class="work-count">(01—03)</p>
+        </div>
+        <div class="project-grid">
+          <article class="project project-large">
+            <a href="#contact" aria-label="Projektanfrage für Offene Räume">
+              <div class="project-image image-one">
+                <span class="project-number">01</span>
+                <div class="orbit" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+              <div class="project-meta">
+                <h2>Offene Räume</h2>
+                <p>Konzept · 2026</p>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="#contact" aria-label="Projektanfrage für Kollektiv">
+              <div class="project-image image-two">
+                <span class="project-number">02</span>
+                <div class="poster" aria-hidden="true">
+                  <span>KOL</span>
+                  <strong>LEK</strong>
+                  <span>TIV</span>
+                </div>
+              </div>
+              <div class="project-meta">
+                <h2>Kollektiv</h2>
+                <p>Identität · 2025</p>
+              </div>
+            </a>
+          </article>
+          <article class="project project-wide">
+            <a href="#contact" aria-label="Projektanfrage für Freies Feld">
+              <div class="project-image image-three">
+                <span class="project-number">03</span>
+                <div class="field" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+              <div class="project-meta">
+                <h2>Freies Feld</h2>
+                <p>Experiment · 2025</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact shell" id="contact">
+        <p class="section-label">03 / Kontakt</p>
+        <div class="contact-row">
+          <h2>Bereit für das<br /><em>nächste Gespräch?</em></h2>
+          <a class="mail-link" href="mailto:hello@example.com">
+            <span>hello@example.com</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer shell">
+      <p>© <span id="year"></span> Mit Anspruch</p>
+      <a href="#top">Nach oben ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
