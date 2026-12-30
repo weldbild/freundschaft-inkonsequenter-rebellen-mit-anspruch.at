@@ -1,0 +1,2 @@
+window.FIRMA_SUPABASE_URL = "";
+window.FIRMA_SUPABASE_ANON_KEY = "";
